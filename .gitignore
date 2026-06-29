@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Allow directories to be traversed
+!*/
+
+# Whitelist markdown files and docs folder
+!*.md
+!docs/**
+
+# Whitelist .gitignore
+!.gitignore
+
+# Explicitly ignore Atmosphere code folder
+Atmosphere/
