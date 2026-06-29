@@ -22,7 +22,7 @@
 
 ## Fase 3: Serviços Stratosphère
 - [x] Desativar verificações criptográficas de assinatura da Nintendo (KIPs)
-- [x] Compilar e empacotar os KIPs iniciais (`loader.kip`, `sm.kip`, `pm.kip`)
+- [x] Compilar e empacotar todos os KIPs centrais (`loader.kip`, `sm.kip`, `pm.kip`, `fs.kip`, `boot.kip`, `spl.kip`, `ncm.kip`)
 - [x] Adaptar o PM (Process Manager) e FS (Filesystem) para UFS/eMMC do S20 FE
 - [ ] Integrar com o kernel Mesosphere
 
