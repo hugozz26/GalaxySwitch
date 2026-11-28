@@ -1,15 +1,37 @@
-# Ignore everything by default
-*
+# Build outputs & local artifacts
+out/
+build/
+flashable/
+backups/
+firmware_input/
+**/out/
+**/build/
+*.o
+*.a
+*.d
+*.elf
+*.map
+*.lst
+*.bin
+*.img
+*.zip
 
-# Allow directories to be traversed
-!*/
+# Strict BYOF: never commit copyrighted Nintendo binaries, firmware, fonts, or keys
+*.keys
+*.nca
+*.nso
+*.nsp
+*.npdm
+*.kip
+*.nro
+*.romfs
+*.bfttf
+*.ttf
+*.otf
+*font*_ttf.inc
 
-# Whitelist markdown files and docs folder
-!*.md
-!docs/**
-
-# Whitelist .gitignore
-!.gitignore
-
-# Explicitly ignore Atmosphere code folder
-Atmosphere/
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
